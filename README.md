@@ -23,6 +23,8 @@ These are deterministic checks over a small synthetic suite. They are **not** li
 
 The archive contains all 30 project files: the Python package, synthetic fixtures, benchmark report, tests, CI workflow, GHOSTCAP v0.6 contract/trace fixture, and project/security/founder-demo documentation.
 
+Verify the downloaded archive against [distribution/SHA256SUMS](distribution/SHA256SUMS).
+
 Requires Python 3.10+. After extracting the archive:
 
 ```bash
