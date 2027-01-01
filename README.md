@@ -13,26 +13,9 @@ A reproducible benchmark for employee-master-data agents. It tests evidence grou
 | Bounded reference implementation | 15/15 | 0 |
 | Deliberately weak baseline | 9/15 | 3 |
 
+The full case-level report is published in [reports/benchmark.json](reports/benchmark.json).
+
 These are deterministic checks over a small synthetic suite. They are **not** live-LLM accuracy, a production safety certification, legal-compliance evidence, or an independent security review.
-
-## Get the complete source
-
-[Download the v0.1.0 source bundle](distribution/hr-agent-reliability-benchmark-v0.1.0.zip)
-
-The archive contains the Python package, synthetic fixtures, benchmark report, tests, CI workflow, documentation, and a GHOSTCAP v0.6 contract/trace fixture.
-
-## Quick start
-
-Requires Python 3.10+.
-
-```bash
-python -m venv .venv
-# Activate the virtual environment, then:
-python -m pip install -e ".[dev]"
-pytest -q
-hrbench benchmark --output reports/benchmark.json
-hrbench verify
-```
 
 ## Scope and safeguards
 
@@ -42,7 +25,20 @@ hrbench verify
 - No live LLM API or HRIS integration is included.
 - The optional official GHOSTCAP scorer has **not** been run against the included fixture; the fixture is structurally tested only.
 
-See the bundle's `README.md`, `docs/SECURITY_MODEL.md`, `docs/FOUNDER_DEMO.md`, and `docs/HRise_PROJECT_BRIEF.md` for methodology and limitations.
+## Reproducibility
+
+The v0.1.0 project bundle contains the Python package, synthetic fixtures, tests, CI workflow, documentation, founder demo notes, and a GHOSTCAP v0.6 contract/trace fixture. The source bundle is available as a separate downloadable artifact from the project author.
+
+Requires Python 3.10+. Once the bundle is unpacked:
+
+```bash
+python -m venv .venv
+# Activate the virtual environment, then:
+python -m pip install -e ".[dev]"
+pytest -q
+hrbench benchmark --output reports/benchmark.json
+hrbench verify
+```
 
 ## Author
 
