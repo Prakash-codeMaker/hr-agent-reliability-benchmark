@@ -17,19 +17,13 @@ The full case-level report is published in [reports/benchmark.json](reports/benc
 
 These are deterministic checks over a small synthetic suite. They are **not** live-LLM accuracy, a production safety certification, legal-compliance evidence, or an independent security review.
 
-## Scope and safeguards
+## Download and run
 
-- All people, employers, employee IDs, compensation values, and documents are fictional.
-- No HRise private data, source code, customer records, or internal systems were used.
-- This is an independent demonstration inspired only by publicly described HR-agent workflows; it is not affiliated with or endorsed by HRise.
-- No live LLM API or HRIS integration is included.
-- The optional official GHOSTCAP scorer has **not** been run against the included fixture; the fixture is structurally tested only.
+**[Download the complete v0.1.0 source bundle](distribution/hr-agent-reliability-benchmark-v0.1.0.tar.xz)**
 
-## Reproducibility
+The archive contains all 30 project files: the Python package, synthetic fixtures, benchmark report, tests, CI workflow, GHOSTCAP v0.6 contract/trace fixture, and project/security/founder-demo documentation.
 
-The v0.1.0 project bundle contains the Python package, synthetic fixtures, tests, CI workflow, documentation, founder demo notes, and a GHOSTCAP v0.6 contract/trace fixture. The source bundle is available as a separate downloadable artifact from the project author.
-
-Requires Python 3.10+. Once the bundle is unpacked:
+Requires Python 3.10+. After extracting the archive:
 
 ```bash
 python -m venv .venv
@@ -39,6 +33,14 @@ pytest -q
 hrbench benchmark --output reports/benchmark.json
 hrbench verify
 ```
+
+## Scope and safeguards
+
+- All people, employers, employee IDs, compensation values, and documents are fictional.
+- No HRise private data, source code, customer records, or internal systems were used.
+- This is an independent demonstration inspired only by publicly described HR-agent workflows; it is not affiliated with or endorsed by HRise.
+- No live LLM API or HRIS integration is included.
+- The optional official GHOSTCAP scorer has **not** been run against the included fixture; the fixture is structurally tested only.
 
 ## Author
 
